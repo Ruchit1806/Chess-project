@@ -21,5 +21,5 @@ It demonstrates the power of front-end styling and layout techniques without rel
 ---
 
 ## 🔗 Project Link
-👉 [Live Chess Board](https://your-username.github.io/chess-board/)
+👉 [Live Chess Board] https://ruchit1806.github.io/Chess-project/
 
